@@ -1,4 +1,4 @@
-Document.addEventListener('DOMContentLoaded', () => {
+document.addEventListener('DOMContentLoaded', () => {
   /* ------------------------------------------------------------------------
      1. Floating Pill Hamburger Drawer
      ------------------------------------------------------------------------ */
