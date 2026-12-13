@@ -832,3 +832,4 @@ document.addEventListener('DOMContentLoaded', () => {
   window.addEventListener('resize', handleScrollOrResize, { passive: true });
 });
 
+
