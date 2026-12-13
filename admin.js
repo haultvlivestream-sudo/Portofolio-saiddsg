@@ -1476,4 +1476,3 @@ document.addEventListener('DOMContentLoaded', () => {
 
   initAdminSession();
 });
-
