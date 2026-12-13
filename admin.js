@@ -1500,5 +1500,3 @@ document.addEventListener('DOMContentLoaded', () => {
 
   initAdminSession();
 });
-
-
