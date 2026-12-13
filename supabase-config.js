@@ -20,3 +20,4 @@
     SUPABASE_PUBLISHABLE_KEY
   );
 })();
+
